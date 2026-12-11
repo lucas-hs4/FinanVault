@@ -1,4 +1,4 @@
-### — FinanVault
+### FinanVault
 
 Baseado na arquitetura do back-end em Node.js, TypeScript, Fastify, Prisma e MongoDB[cite: 10]:
 
